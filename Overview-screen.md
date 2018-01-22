@@ -20,3 +20,4 @@ Below this list some simple statistics should be displayed:
 3. The date of the last refresh
 
 Below you see how this screen could look like.
+![](https://github.com/ppbdrinker/CryptoCurrenciesCodingChallenge/blob/master/Images/Overview.png)
