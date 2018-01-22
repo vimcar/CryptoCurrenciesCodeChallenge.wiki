@@ -1,5 +1,3 @@
-# Vimcar iOS code challenge
-
 ## Definition
 Your task is to write a simple two-screen application that displays trade market information about popular cryptocurrencies.
 
