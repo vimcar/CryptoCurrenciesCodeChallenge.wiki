@@ -4,7 +4,7 @@ Your task is to write a simple two-screen application that displays trade market
 Follow the links for the detailed requirements on the [first screen](https://github.com/ppbdrinker/CryptoCurrenciesCodingChallenge/wiki/Overview-screen) and the [second screen](https://github.com/ppbdrinker/CryptoCurrenciesCodingChallenge/wiki/Details-screen).
 
 ## Tools of the trade 
-You should be using the [Coinmarketcap public API](https://coinmarketcap.com/api/). It is a very simple API that has only two endpoints and delivers JSON payloads in response.
+You should be using the [Coinmarketcap public API](https://coinmarketcap.com/api/). It is a very simple API that has only three endpoints and delivers JSON payloads in response.
 
 Required image assets can be found [at this repository](https://github.com/cjdowner/cryptocurrency-icons).
 
