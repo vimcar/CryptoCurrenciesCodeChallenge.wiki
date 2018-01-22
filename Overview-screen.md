@@ -21,5 +21,6 @@ Below this list some simple statistics should be displayed:
 
 Selecting one of the elements of this list should open the [details screen](https://github.com/ppbdrinker/CryptoCurrenciesCodingChallenge/wiki/Details-screen).
 
-Below you see how this screen could look like.
+Please find the image below to get an idea of how this screen could look like:
+
 ![](https://github.com/ppbdrinker/CryptoCurrenciesCodingChallenge/blob/master/Images/Overview.png)
