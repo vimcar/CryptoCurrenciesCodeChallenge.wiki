@@ -7,3 +7,4 @@ The purpose of this screen is pretty obvious: to display more details about a ch
 3. Between these two sections of the screen there is a list of details about the cryptocurrency, such as global rank of the currency, the last update timestamp, formatted as "dd.MM.yyyy, HH:mm:ss UTC", price per coin, hourly, daily and weekly deltas of the market capitalization for this crypto.
 
 An example of how this screen should look like is depicted on the image below.
+![](https://github.com/ppbdrinker/CryptoCurrenciesCodingChallenge/blob/master/Images/Details.png)
