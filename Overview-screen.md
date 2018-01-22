@@ -19,5 +19,7 @@ Below this list some simple statistics should be displayed:
 2. Bitcoin market share in percents
 3. The date of the last refresh
 
+Selecting one of the elements of this list should open the [details screen](https://github.com/ppbdrinker/CryptoCurrenciesCodingChallenge/wiki/Details-screen).
+
 Below you see how this screen could look like.
 ![](https://github.com/ppbdrinker/CryptoCurrenciesCodingChallenge/blob/master/Images/Overview.png)
