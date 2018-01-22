@@ -3,6 +3,8 @@
 ## Definition
 Your task is to write a simple two-screen application that displays trade market information about popular cryptocurrencies.
 
+Follow the links for the detailed requirements on the [first screen](https://github.com/ppbdrinker/CryptoCurrenciesCodingChallenge/wiki/Overview-screen) and the [second screen](https://github.com/ppbdrinker/CryptoCurrenciesCodingChallenge/wiki/Details-screen)
+
 ## Tools of the trade 
 You should be using the [Coinmarketcap public API](https://coinmarketcap.com/api/) or any other publicly available API of your choice.
 
