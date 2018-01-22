@@ -8,10 +8,10 @@ For each currency a brief set of data is displayed in the overview screen:
 4. Timestamp of the last update for this currency.
 
 Additional requirements (bonus points for satisfying these):
-* Coin price formatting should have the precision of 0.01 **EUR**,
-* Show the cryptocurrency icon next to its' name,
-* Market capitalization should be formatted to the highest human-readable order of magnitude, with a precision of 0.01: if bitcoin has market capitalization of 146.245.757.832€, display it as "146.25 B €" (146.25 billion **EUR**). 267.878.12€ should be displayed as "267.88 M €" (267.88 million **EUR**),
-* Next to the weekly change in price, show "↑" for a growth of 5%..9%, "↑↑" for a growth of 10%..19%, and "↑↑↑" for 20%+ growth. "↓", "↓↓" and "↓↓↓" for negative values,
+* Coin price formatting should have the precision of 0.01 **EUR**;
+* Show the cryptocurrency icon next to its' name;
+* Market capitalization should be formatted to the highest human-readable order of magnitude, with a precision of 0.01: if bitcoin has market capitalization of 146.245.757.832€, display it as "146.25 B €" (146.25 billion **EUR**). 267.878.12€ should be displayed as "267.88 M €" (267.88 million **EUR**);
+* Next to the weekly change in price, show "↑" for a growth of 5%..9%, "↑↑" for a growth of 10%..19%, and "↑↑↑" for a 20%+ growth. "↓", "↓↓" and "↓↓↓" for negative values;
 * A button in the navigation bar to re-fetch/refresh data.
 
 Below this list some simple statistics should be displayed:
