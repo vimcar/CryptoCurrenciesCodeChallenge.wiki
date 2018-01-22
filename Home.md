@@ -14,6 +14,10 @@ You may use any third-party frameworks and dependencies management utilities, su
 
 Use Objective-C or Swift.
 
+The app should support portrait mode on the devices of phone family. No landscape or tablet version is required.
+
+There is no restriction on the minimal iOS version.
+
 ## Result
 
 The result of your work should be a link to the github repository that contains a complete XCode project which could be compiled and run in an iOS simulator. Provide build instructions, if needed/wanted.
