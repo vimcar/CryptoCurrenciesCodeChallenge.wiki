@@ -15,9 +15,9 @@ Additional requirements (bonus points for satisfying these):
 * A button in the navigation bar to re-fetch/refresh data.
 
 Below this list some simple statistics should be displayed:
-1. Number of active currencies
-2. Bitcoin market share in percents
-3. The date of the last refresh
+1. Number of active currencies,
+2. Bitcoin market share in percents,
+3. The date of the last refresh.
 
 Selecting one of the elements of this list should open the [details screen](https://github.com/ppbdrinker/CryptoCurrenciesCodingChallenge/wiki/Details-screen).
 
