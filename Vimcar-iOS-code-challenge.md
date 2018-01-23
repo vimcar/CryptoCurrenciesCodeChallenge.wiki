@@ -5,6 +5,8 @@ Follow the links for the detailed requirements on the [first screen](https://git
 
 If you feel like going further, check out the [bonus tasks](https://github.com/ppbdrinker/CryptoCurrenciesCodingChallenge/wiki/Bonus-tasks) page.
 
+Total time spent on this challenge should be within 2-2.5 hrs, with a maximum of 3 hrs.
+
 ## Tools of the trade 
 You should be using the [Coinmarketcap public API](https://coinmarketcap.com/api/). It is a very simple API that has only three endpoints and delivers JSON payloads in response.
 
