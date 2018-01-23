@@ -1,5 +1,5 @@
 
-First screen contains the list of top **150** cryptocurrencies that have the highest market capitalization value. This list should be sorted by the relevance for a broker, i.e. most recently updated currency should be displayed on the top, whereas the oldest value is on the bottom. If two currencies have the same relevance, the one with the higher market capitalization should be displayed first. All the necessary information is delivered by the API mentioned on the index page of this wiki.
+First screen contains the list of top **150** cryptocurrencies that have the highest market capitalization value. This list should be sorted by the currency rank and by the relevance for a broker. Relevance is determined by how old the data is, i.e. when it was last updated. If two currencies have the same relevance, the one with the higher market capitalization should be displayed first. All the necessary information is delivered by the API mentioned on the index page of this wiki.
 
 For each currency a brief set of data is displayed in the overview screen:
 1. Currency name and code, currency rating by the market capitalization share,
