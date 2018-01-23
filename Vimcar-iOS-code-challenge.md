@@ -16,7 +16,7 @@ Use Objective-C or Swift.
 
 The app should support portrait mode on the devices of phone family. No landscape or tablet version is required.
 
-There is no restriction on the minimal iOS version. You may use all the newest frameworks and features of Cocoa Touch.
+There is no restriction on the minimal iOS version. You may use all the newest frameworks and features of the iOS SDK.
 
 ## Result
 
