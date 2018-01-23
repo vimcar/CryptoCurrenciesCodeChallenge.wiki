@@ -17,7 +17,7 @@ Additional requirements (bonus points for satisfying these):
 Below this list some simple statistics should be displayed:
 1. Number of active currencies,
 2. Bitcoin market share in percents,
-3. The date of the successful last refresh request execution.
+3. The date of the last **successful** refresh request execution.
 
 Selecting one of the elements of this list should open the [details screen](https://github.com/ppbdrinker/CryptoCurrenciesCodingChallenge/wiki/Details-screen).
 
